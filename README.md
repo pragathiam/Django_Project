@@ -1,2 +1,2 @@
-# Django_Project
+# Django1_Project
 Django Description
